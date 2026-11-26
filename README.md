@@ -46,3 +46,4 @@ The codebase is organized by project tasks, with each folder containing its stan
 
 1. Open MATLAB and navigate to the desired task folder (e.g., `Task_1`, `Task_3`, or `Task_4`).
 2. Run the corresponding main script (`main_task_XX.m`) to automatically load simulation parameters, execute the Simulink model, and generate the single-patient and population-level plots.
+> **Note on Proprietary Course Material:** To respect university copyright,  the virtual patient dataset `patient#001.mat`–`patient#100.mat`) provided by the course instructors are excluded from this public repository. 
